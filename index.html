@@ -3,29 +3,84 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Laxmi Polymaths</title>
+    <title>Polymaths E-Learning</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <h1>Welcome to Laxmi Polymaths</h1>
+    <nav>
+        <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#instructors">Instructors</a></li>
+            <li><a href="#why-choose-us">Why Choose Us</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#class-details">Class Details</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <header id="hero">
+        <h1>Welcome to Polymaths E-Learning</h1>
+        <p>Your journey to knowledge starts here!</p>
+        <a href="#join-class" class="btn">Join a Class</a>
     </header>
-    <main>
-        <section id="about">
-            <h2>About Us</h2>
-            <p>We are passionate about learning and development.</p>
-        </section>
-        <section id="services">
-            <h2>Our Services</h2>
-            <p>Providing high-quality educational services.</p>
-        </section>
-        <section id="contact">
-            <h2>Contact Us</h2>
-            <p>Get in touch with us!</p>
-        </section>
-    </main>
+    <section id="instructors">
+        <h2>Meet Our Instructors</h2>
+        <div class="instructor-profile">
+            <h3>Instructor Name</h3>
+            <p>About the instructor...</p>
+        </div>
+        <!-- Repeat for other instructors -->
+    </section>
+    <section id="why-choose-us">
+        <h2>Why Choose Us</h2>
+        <p>Reasons to choose our online classes...</p>
+    </section>
+    <section id="features">
+        <h2>Features</h2>
+        <ul>
+            <li>Feature 1</li>
+            <li>Feature 2</li>
+            <li>Feature 3</li>
+        </ul>
+    </section>
+    <section id="class-details">
+        <h2>Class Details</h2>
+        <p>Description of the classes offered...</p>
+    </section>
+    <section id="payment">
+        <h2>Payment</h2>
+        <p>Scan the QR code below to pay via UPI:</p>
+        <img src="upiqr.png" alt="UPI QR Code">
+    </section>
+    <section id="registration">
+        <h2>Registration Form</h2>
+        <form onsubmit="return validateForm()">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <button type="submit">Register</button>
+        </form>
+    </section>
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Get in touch:</p>
+        <button onclick="location.href='tel:+1234567890'">Phone</button>
+        <button onclick="location.href='mailto:info@example.com'">Email</button>
+        <button onclick="location.href='https://wa.me/1234567890'">WhatsApp</button>
+    </section>
     <footer>
-        <p>&copy; 2026 Laxmi Polymaths</p>
+        <p>&copy; 2026 Polymaths E-Learning</p>
     </footer>
+    <script>
+        function validateForm() {
+            var name = document.getElementById('name').value;
+            var email = document.getElementById('email').value;
+            if (name === '' || email === '') {
+                alert('All fields must be filled out');
+                return false;
+            }
+            return true;
+        }
+    </script>
 </body>
 </html>
